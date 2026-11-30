@@ -1,6 +1,6 @@
-FROM debian:13.7-slim
+FROM debian:13.8-slim
 
-ENV DEBIAN_VERSION="13.7"
+ENV DEBIAN_VERSION="13.8"
 ENV JAVA_VERSION="25.0.5"
 
 ARG BUILD_DATE="development"

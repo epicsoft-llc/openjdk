@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 the images are tagged with the Java version they contain — so every entry is headed by the date it reached `main`.
 That date is also its git tag, with a release on GitHub.
 
+## 2026-11-30
+
+### Security
+- JDK images of all four Java versions on `docker:29.10.1-dind` (was `29.10.0-dind`), the Docker release with
+  security fixes; it stays on Alpine `3.24.4`, like the JRE images
+- The Debian pair moves to `debian:13.8-slim` (was `13.7-slim`), the newest Debian point release; Java stays
+  `25.0.5.1+2` from `trixie-security`
+
 ## 2026-11-19
 
 ### Security
