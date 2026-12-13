@@ -5,6 +5,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 the images are tagged with the Java version they contain — so every entry is headed by the date it reached `main`.
 That date is also its git tag, with a release on GitHub.
 
+## 2026-12-13
+
+### Security
+- Alpine `3.25.0`, the new stable release line, for the JDK and JRE images of all four Java versions (was `3.24.4`):
+  `docker:29.10.1-dind` moved its base to Alpine `3.25.0`, and the JRE images follow on `alpine:3.25.0`, so both images
+  of a Java version stay on the same Alpine release
+- Java 25 package revision `25.0.5.1_p2-r1`, the one Alpine `3.25` ships (was `-r0`); the weekly build of `jdk25`
+  failed on 2026-12-12 because the pinned revision is not in Alpine `3.25`. Java 11, 17 and 21 keep their package
+  revisions, which Alpine `3.25` ships unchanged
+
 ## 2026-11-30
 
 ### Security
