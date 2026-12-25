@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 the images are tagged with the Java version they contain — so every entry is headed by the date it reached `main`.
 That date is also its git tag, with a release on GitHub.
 
+## 2026-12-25
+
+### Security
+- JDK images of all four Java versions on `docker:29.10.2-dind` (was `29.10.1-dind`), the Docker release built with Go
+  `1.27.5` and with security fixes in its libraries
+- Alpine `3.25.1` for the JDK and JRE images of all four Java versions (was `3.25.0`); the package upgrade of the build
+  brings BusyBox `1.38.0-r13` with the security patches Alpine added on 2026-12-16 and 2026-12-17
+
 ## 2026-12-13
 
 ### Security

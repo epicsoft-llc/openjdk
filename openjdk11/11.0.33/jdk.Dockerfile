@@ -1,4 +1,4 @@
-FROM docker:29.10.1-dind
+FROM docker:29.10.2-dind
 
 ENV DOCKER_VERSION="29.10.1"
 ENV ALPINE_VERSION="3.25.0"
