@@ -150,6 +150,9 @@ green commit of the default branch that carries the entry. Until then the entry 
 fixed, and a correction goes into the next entry. A tag pipeline runs only `github-release`, which waits for the tag on
 GitHub and creates the release from that entry. Tags are protected, because `GITHUB_TOKEN` is a protected variable.
 
+On the default branch `DEP:image` and `SEC:image` then warn about updates and known vulnerabilities in the published images, see
+[image-check](https://gitlab.com/epicsoft-networks/ci/-/blob/main/image-check/README.md); justified exceptions go into `.image-check.json`.
+
 ## Checking a change locally
 
 CI has no test stage; the build jobs are the verification (`java --version` and the OS release file, plus

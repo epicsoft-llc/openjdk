@@ -1,6 +1,7 @@
 stages:
   - build
   - release
+  - check
 
 image: docker:latest
 
@@ -31,6 +32,12 @@ after_script:
   - if: $CI_COMMIT_TAG == null
 
 include:
+  #### Warns about updates and known vulnerabilities in the published images: DEP:image and SEC:image
+  - project: epicsoft-networks/ci
+    ref: main
+    file: templates/image-check.yml
+    inputs:
+      images: "$CI_REGISTRY_IMAGE:jdk-latest $CI_REGISTRY_IMAGE:jdk-debian-headless-latest $CI_REGISTRY_IMAGE:jre11-latest $CI_REGISTRY_IMAGE:jre17-latest $CI_REGISTRY_IMAGE:jre21-latest $CI_REGISTRY_IMAGE:jre25-latest"
   - local: openjdk11/11.0.33/.gitlab-ci.yml
     rules: *notOnTags
   - local: openjdk17/17.0.21/.gitlab-ci.yml
